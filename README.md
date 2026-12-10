@@ -193,7 +193,7 @@ The main colors and font stacks are CSS custom properties at the top of `styles.
 
 ## License
 
-Copyright © 2026 Sudarshan Chaudhari.
+Copyright © 2026 Sudarshan Kishor Chaudhari (SudarshanTechLabs).
 
 Released under the [MIT License](LICENSE).
 
@@ -201,7 +201,7 @@ Released under the [MIT License](LICENSE).
 
 ## About
 
-I'm Sudarshan Chaudhari, a Senior Quality Engineer, Test Automation specialist, and AI systems builder based in Bangkok, Thailand.
+I'm Sudarshan Kishor Chaudhari, a Senior Quality Engineer, Test Automation specialist, and AI systems builder based in Bangkok, Thailand.
 
 I have 13+ years of experience in software quality engineering, working across SaaS, fintech, gaming, web, mobile, cloud, and digital signage platforms. My background combines hands-on test automation with QA leadership, test strategy, CI/CD, release quality, production investigation, and cross-platform validation.
 
